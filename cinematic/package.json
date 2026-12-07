@@ -1,0 +1,17 @@
+{
+  "name": "sset-cinematic",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "for c in Intro Explore Connect Experience Countdown; do remotion render src/index.ts $c out/$c.mp4 --codec=h264 --crf=23 --pixel-format=yuv420p --gl=swangle --concurrency=1; done"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@remotion/cli": "^4.0.548",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.548"
+  }
+}
