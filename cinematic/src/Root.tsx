@@ -228,10 +228,6 @@ const Intro: React.FC = () => {
         <Sparks seed="intro" start={60} n={90} color={YEL} />
 
         <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center'}}>
-          <div style={{position: 'absolute', top: 250, fontFamily: BODY, fontWeight: 300, fontSize: 46, color: '#c4c9ea',
-            letterSpacing: `${interpolate(f, [66, 100], [0.6, 0.04], {...clamp, easing: eOut})}em`, opacity: interpolate(f, [66, 86], [0, 1], clamp)}}>
-            Welcome Marie Curie Highschool
-          </div>
           <div style={{display: 'flex', gap: 10, fontFamily: DISPLAY, fontWeight: 900, fontStretch: '125%', fontSize: 340, lineHeight: 1, perspective: 900, marginTop: -40}}>
             {sset.map((c, i) => {
               const s = spring({frame: f - 66 - i * 4, fps, config: {damping: 12, stiffness: 120}});
